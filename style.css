@@ -1,0 +1,9 @@
+body {
+  font-family: "Times New Roman", serif;
+}
+
+.card-title {
+  font-family: 'Italianno', cursive;
+  font-size: 1.7rem;
+  color: #222;
+}

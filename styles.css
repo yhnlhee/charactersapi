@@ -1,0 +1,50 @@
+body {
+    background-color: #120630;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
+h1 {
+    color: yellow;
+    font-family: 'Anton', sans-serif;
+    margin-bottom: 30px;
+}
+
+.custom-navbar {
+    background-color: #212d36dc;
+}
+
+.card {
+    background-color: #493f61;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card-body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.character-image {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.info-label {
+    color: #ffcc00;
+}
+
+a.back-link {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+}
+a.back-link:hover {
+    color: white;
+    text-decoration: underline;
+}
